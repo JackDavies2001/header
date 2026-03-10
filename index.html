@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Header — jackdjd.com</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- Wix HTML Component SDK — enables proper postMessage resize -->
+<script src="https://static.parastorage.com/services/wix-code-viewer-app/1.220.0/wix-sdk.min.js"></script>
+</head>
+<body style="margin:0;padding:0;background:#fff;">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+html,body{width:100%;overflow:hidden;}
+
+.jd-wrap{
+  font-family:'Inter','Helvetica Neue',Helvetica,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  background:#ffffff;
+  width:100%;
+}
+
+.jd-bar{
+  height:56px;padding:0 24px;
+  display:flex;align-items:center;justify-content:space-between;
+  border-bottom:1px solid #e4e7ec;
+  box-shadow:0 1px 3px rgba(16,24,40,0.06);
+  background:#fff;
+}
+
+.jd-logo{
+  font-size:17px;font-weight:700;color:#1a1a2e;
+  text-decoration:none;letter-spacing:-0.4px;
+  display:flex;align-items:center;flex-shrink:0;white-space:nowrap;
+}
+.jd-logo-dot{color:#1a56db;}
+.jd-logo-badge{
+  font-size:9.5px;font-weight:600;text-transform:uppercase;
+  letter-spacing:0.5px;background:#e8f0fe;color:#1a56db;
+  padding:2px 6px;border-radius:4px;margin-left:8px;
+  line-height:1;position:relative;top:1px;white-space:nowrap;
+}
+
+.jd-nav{display:flex;align-items:center;gap:0;list-style:none;}
+.jd-nav a{
+  font-size:13px;font-weight:500;color:#344054;
+  text-decoration:none;padding:5px 9px;border-radius:6px;
+  transition:all 0.15s;white-space:nowrap;display:block;
+}
+.jd-nav a:hover{background:#f0f2f5;color:#1a1a2e;}
+.jd-nav a.active{background:#e8f0fe;color:#1a56db;font-weight:600;}
+.jd-nav-sep{width:1px;height:18px;background:#e4e7ec;margin:0 4px;flex-shrink:0;}
+.jd-nav-websites a{
+  background:#fff7ed;color:#c2410c !important;border:1px solid #fed7aa;
+  font-weight:600;font-size:12.5px;padding:4px 10px;border-radius:6px;
+}
+.jd-nav-websites a:hover{background:#ffedd5 !important;border-color:#fb923c !important;color:#9a3412 !important;}
+.jd-nav-cta a{
+  background:#1a56db;color:#ffffff !important;
+  padding:6px 14px;border-radius:6px;font-weight:600;font-size:12.5px;margin-left:4px;
+}
+.jd-nav-cta a:hover{background:#1347c0 !important;}
+
+.jd-hamburger{
+  display:none;flex-direction:column;gap:5px;
+  cursor:pointer;padding:8px;margin:-8px;
+  background:none;border:none;flex-shrink:0;
+  -webkit-tap-highlight-color:transparent;
+}
+.jd-hamburger span{
+  display:block;width:22px;height:2px;background:#344054;
+  border-radius:2px;transition:transform 0.25s,opacity 0.25s;
+  pointer-events:none;
+}
+
+.jd-mobile-menu{
+  display:none;
+  background:#ffffff;
+  border-top:1px solid #f1f5f9;
+}
+.jd-mobile-menu.open{ display:block; }
+.jd-mobile-menu a{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:14px 20px;
+  font-size:15px;font-weight:500;color:#1a1a2e;
+  text-decoration:none;
+  border-bottom:1px solid #f5f7fa;
+  -webkit-tap-highlight-color:transparent;
+}
+.jd-mobile-menu a:active{background:#f8fafc;}
+.jd-mobile-menu a.active{color:#1a56db;font-weight:600;}
+.jd-mobile-menu .arr{color:#d1d5db;font-size:15px;pointer-events:none;}
+.jd-mobile-menu .mob-websites{color:#c2410c;font-weight:600;}
+.jd-mobile-menu .mob-contact{
+  display:block;text-align:center;
+  margin:12px 16px 16px;padding:14px;
+  background:#1a56db;color:#fff !important;
+  border-radius:10px;font-weight:600;border-bottom:none;
+}
+.jd-mobile-menu .mob-contact:active{background:#1347c0 !important;}
+</style>
+
+<div class="jd-wrap" id="jd-wrap">
+  <div class="jd-bar" id="jd-bar">
+    <a class="jd-logo" href="https://www.jackdjd.com/"
+       onclick="try{window.top.location.href=this.href;}catch(e){window.location.href=this.href;}return false;">
+      jackdjd<span class="jd-logo-dot">.com</span>
+      <span class="jd-logo-badge" id="jd-badge">Intune · M365 · Security</span>
+    </a>
+    <nav id="jd-dnav">
+      <ul class="jd-nav">
+        <li><a href="https://www.jackdjd.com/" onclick="try{window.top.location.href=this.href;}catch(e){window.location.href=this.href;}return false;">Home</a></li>
+        <li><a href="https://www.jackdjd.com/about" onclick="try{window.top.location.href=this.href;}catch(e){window.location.href=this.href;}return false;">About</a></li>
+        <li><a href="https://www.jackdjd.com/it-tools" onclick="try{window.top.location.href=this.href;}catch(e){window.location.href=this.href;}return false;">Tools</a></li>
+        <li><a href="https://www.jackdjd.com/projects" onclick="try{window.top.location.href=this.href;}catch(e){window.location.href=this.href;}return false;">Projects</a></li>
+        <li><a href="https://www.jackdjd.com/blog" onclick="try{window.top.location.href=this.href;}catch(e){window.location.href=this.href;}return false;">Guides & Blog</a></li>
+        <li class="jd-nav-sep"></li>
+        <li class="jd-nav-websites"><a href="https://www.jackdjd.com/websites" onclick="try{window.top.location.href=this.href;}catch(e){window.location.href=this.href;}return false;">✦ Websites</a></li>
+        <li class="jd-nav-cta"><a href="https://www.jackdjd.com/contact" onclick="try{window.top.location.href=this.href;}catch(e){window.location.href=this.href;}return false;">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="jd-hamburger" id="jd-hbg" onclick="toggleMenu()">
+      <span id="b1"></span><span id="b2"></span><span id="b3"></span>
+    </button>
+  </div>
+
+  <div class="jd-mobile-menu" id="jd-mmenu">
+    <a href="https://www.jackdjd.com/" onclick="try{window.top.location.href=this.href;}catch(e){window.location.href=this.href;}return false;">Home <span class="arr">›</span></a>
+    <a href="https://www.jackdjd.com/about" onclick="try{window.top.location.href=this.href;}catch(e){window.location.href=this.href;}return false;">About <span class="arr">›</span></a>
+    <a href="https://www.jackdjd.com/it-tools" onclick="try{window.top.location.href=this.href;}catch(e){window.location.href=this.href;}return false;">Tools <span class="arr">›</span></a>
+    <a href="https://www.jackdjd.com/projects" onclick="try{window.top.location.href=this.href;}catch(e){window.location.href=this.href;}return false;">Projects <span class="arr">›</span></a>
+    <a href="https://www.jackdjd.com/blog" onclick="try{window.top.location.href=this.href;}catch(e){window.location.href=this.href;}return false;">Guides & Blog <span class="arr">›</span></a>
+    <a class="mob-websites" href="https://www.jackdjd.com/websites" onclick="try{window.top.location.href=this.href;}catch(e){window.location.href=this.href;}return false;">✦ Websites <span class="arr">›</span></a>
+    <a class="mob-contact" href="https://www.jackdjd.com/contact" onclick="try{window.top.location.href=this.href;}catch(e){window.location.href=this.href;}return false;">Contact →</a>
+  </div>
+</div>
+
+<script>
+var menuOpen = false;
+
+// Send height using every possible Wix method
+function sendHeight(h) {
+  // Method 1: Wix SDK (loaded via script tag above)
+  try { window.Wix.setHeight(h); } catch(e){}
+  // Method 2: Standard postMessage
+  try { window.parent.postMessage({ height: h }, '*'); } catch(e){}
+  // Method 3: Wix-specific postMessage format
+  try { window.parent.postMessage(JSON.stringify({ height: h }), '*'); } catch(e){}
+  // Method 4: document.height style
+  try { window.parent.postMessage({ type: 'height', value: h }, '*'); } catch(e){}
+}
+
+// Poll and keep sending until Wix responds
+function sendHeightRepeat(h, times) {
+  sendHeight(h);
+  if (times > 0) setTimeout(function(){ sendHeightRepeat(h, times - 1); }, 100);
+}
+
+function isMobile() {
+  var sw = window.screen ? window.screen.width : 9999;
+  var touch = ('ontouchstart' in window) || (navigator.maxTouchPoints > 0);
+  var ua = /Android|iPhone|iPod|Mobile/i.test(navigator.userAgent);
+  return sw <= 768 && (touch || ua);
+}
+
+function applyLayout() {
+  var mob = isMobile();
+  document.getElementById('jd-dnav').style.display  = mob ? 'none'        : 'flex';
+  document.getElementById('jd-hbg').style.display   = mob ? 'flex'        : 'none';
+  document.getElementById('jd-badge').style.display = mob ? 'none'        : 'inline-block';
+  document.getElementById('jd-bar').style.padding   = mob ? '0 16px'      : '0 24px';
+  if (!mob) closeMenu();
+  sendHeightRepeat(56, 3);
+}
+
+function toggleMenu() {
+  menuOpen = !menuOpen;
+  var menu = document.getElementById('jd-mmenu');
+  if (menuOpen) {
+    menu.classList.add('open');
+    document.getElementById('b1').style.transform = 'translateY(7px) rotate(45deg)';
+    document.getElementById('b2').style.opacity   = '0';
+    document.getElementById('b3').style.transform = 'translateY(-7px) rotate(-45deg)';
+    // Keep sending expanded height until Wix resizes
+    sendHeightRepeat(450, 10);
+  } else {
+    closeMenu();
+  }
+}
+
+function closeMenu() {
+  menuOpen = false;
+  document.getElementById('jd-mmenu').classList.remove('open');
+  document.getElementById('b1').style.transform = '';
+  document.getElementById('b2').style.opacity   = '1';
+  document.getElementById('b3').style.transform = '';
+  sendHeightRepeat(56, 5);
+}
+
+// Active links
+(function(){
+  try {
+    var path = '/';
+    try { path = window.top.location.pathname; } catch(e) { path = window.location.pathname; }
+    document.querySelectorAll('.jd-nav a, .jd-mobile-menu a').forEach(function(a){
+      if (!a.href) return;
+      try {
+        var lp = new URL(a.href).pathname;
+        if (lp === path || (lp !== '/' && path.indexOf(lp) === 0)) a.classList.add('active');
+      } catch(e){}
+    });
+  } catch(e){}
+})();
+
+// Wait for Wix SDK to load then apply
+window.addEventListener('load', function() {
+  applyLayout();
+  // Send initial height after SDK ready
+  setTimeout(function(){ sendHeightRepeat(56, 5); }, 500);
+});
+window.addEventListener('resize', applyLayout);
+</script>
+</body>
+</html>
